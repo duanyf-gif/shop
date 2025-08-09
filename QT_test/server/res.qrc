@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/activity.png</file>
+        <file>images/goods.png</file>
+        <file>images/customer.png</file>
+        <file>images/btn_add_h.png</file>
+        <file>images/pisshow.jpg</file>
+        <file>images/logo1.pbm</file>
+        <file>images/btn_delete_n.png</file>
+        <file>images/search.jpg</file>
+        <file>images/refresh.jpg</file>
+        <file>images/x1.svg</file>
+        <file>images/x2.svg</file>
+    </qresource>
+</RCC>
